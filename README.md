@@ -25,7 +25,9 @@ Kısayollar arasında yeni not için **Ctrl+N**, kaydetmek için **Ctrl+S**, yen
 
 ## Ekran görüntüleri
 
-Windows ekran görüntüleri daha sonra eklenecek. Çekim için iki senaryo hazır: kayıtlı bir not açıkken liste ve düzenleme paneli, ayrıca bir not TXT olarak dışa aktarılırken kaydetme penceresi.
+![Not kaydetme ve düzenleme tarihleri](docs/not-kaydetme.png)
+
+![Uygulama yeniden açıldığında kayıtlı notun yüklenmesi](docs/not-yukleme.png)
 
 ## Bilinen sınırlamalar ve geliştirme notları
 
